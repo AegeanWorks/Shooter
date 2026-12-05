@@ -443,3 +443,8 @@ wave, best streak, time) plus `NEW BEST` when the run beats the loaded best and
 <!-- aegean:license:start -->
 Free for personal play under the Aegean Game License 1.1 (AGL-1.1); see [LICENSE](LICENSE). It is DRM-free: Licensor ships no DRM and a distributor may not add it. Streaming, modding and free mods are allowed. Commercial use, paid mods and AI training need the Aegean Commercial License 1.0 (ACL-1.0); see [COMMERCIAL.md](COMMERCIAL.md).
 <!-- aegean:license:end -->
+
+## Vendored Keystone engine
+
+This archived copy bundles the former Python Keystone engine under `vendor/keystone/` (frozen snapshot from before the Rust rewrite, commit `b2823fc^`) so it stays runnable without a Keystone checkout: `python play.py --simulate --frames 120` uses the vendored engine automatically. Headless simulation needs numpy; rendered runs need the pinned PyOpenGL/glfw stack in `vendor/requirements.txt`.
+

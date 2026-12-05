@@ -25,6 +25,8 @@ from pathlib import Path
 
 SHOOTER_DIR = Path(__file__).resolve().parent
 KEYSTONE_DIR = SHOOTER_DIR.parent / "keystone"
+if (SHOOTER_DIR / "vendor" / "keystone" / "__main__.py").is_file():
+    KEYSTONE_DIR = SHOOTER_DIR / "vendor"
 GAME_SPEC = "shooter.game:ShooterGame"
 
 
